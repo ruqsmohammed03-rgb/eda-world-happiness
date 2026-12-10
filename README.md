@@ -27,6 +27,10 @@ Nordic countries form a tight cluster at the top. Sub-Saharan Africa clusters at
 ### Finding 3: Freedom Matters More Than You'd Expect
 The freedom to make life choices ranks higher in feature importance than generosity or perceptions of corruption. Small finding, big implication.
 
+## Important limitation
+
+The findings are exploratory associations, not causal effects. Country-level correlation can be affected by omitted variables and overlapping measures of economic, social, and institutional conditions.
+
 ---
 
 ## 🗂️ Project Structure
