@@ -16,11 +16,11 @@ An honest log of what was easy, what tripped me up, and what surprised me.
 
 ## Correlation Analysis
 
-**Big insight:**
-I assumed GDP would dominate. It's strong, but social support is nearly as strong. This matters for AI/ML — if I blindly used GDP as my only feature in a predictive model, I'd leave a lot of signal on the table.
+**Prior observation (not currently reproducible from this repository):**
+An earlier run suggested GDP and social support were both correlated with happiness. The source data and notebook outputs are not checked in, so this observation should be revalidated against the exact dataset before being treated as a finding.
 
 **What surprised me:**
-Generosity has almost no correlation with happiness. This felt counterintuitive. Possible explanation: wealthy, happy countries may donate more in absolute terms, but the *proportion* they give (relative to income) doesn't track happiness. Context matters when interpreting correlations.
+An earlier run suggested a weak correlation for generosity. Without the source data and outputs, this result is unverified. Any proposed explanation is speculative; correlation alone cannot establish why measures are associated.
 
 ---
 
